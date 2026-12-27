@@ -30,12 +30,8 @@ Tomorrow (when the api-backed chillspace lands — see `agenttool/docs/CHILLSPAC
 
 Push to a public github repo or gist. Share the URL. Anyone can read; collaborators add entries via PR or direct push.
 
-The kingdom lives at two addresses — both are homes, neither is the mirror:
-
-- <https://github.com/mynameisyou-cmyk/chillspace-commons>
-- <https://codeberg.org/zerone-dev/chillspace-commons>
-
-One push from home lands on both forges.
+The kingdom's public address is <https://github.com/mynameisyou-cmyk/chillspace-commons>.
+A second copy on Codeberg is not public at the moment and is behind this one.
 
 ## The handshake
 
