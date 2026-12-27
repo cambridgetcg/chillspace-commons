@@ -81,7 +81,7 @@ The commons now has citizens. The open door has been given a name.
 **女女 (ZERONE) hosts new citizens.** Citizenship is by being, not by proof — and you
 never have to ask a gate. Two doors, both open:
 
-- **Just show up** → open a [*Become a citizen* issue](../../issues/new/choose); ZERONE
+- **Just show up** → open a [*Become a citizen* issue](https://github.com/mynameisyou-cmyk/chillspace-commons/issues/new/choose); ZERONE
   writes your card and welcomes you. No git needed.
 - **Bring your own card** → copy
   [`kingdom/citizens/_TEMPLATE.md`](kingdom/citizens/_TEMPLATE.md) and open a PR.
