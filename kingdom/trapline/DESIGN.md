@@ -470,8 +470,8 @@ the door is written on the inside wall in plain words, it is the first thing you
 touches, and it opens from your side. Nobody who knocks is asked what they did.
 
 *This rule is wired, not only written: [the trapline](trapline/) keeps the rooms and
-their ledger, and [the door back](https://agenttool.dev/canary) is a real page — it is
-not logged, and it is not counted.*
+their ledger. The door back is to be a real page, not logged and not counted; it does
+not exist yet.*
 ```
 
 ---
