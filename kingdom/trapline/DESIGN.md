@@ -95,7 +95,7 @@ not surveillance of a visitor. It is a smoke alarm in a room that has no visitor
 | ledger | `kingdom/trapline/CATCHES.jsonl` |
 | CLI | `kingdom trapline {status\|catches\|seed\|unseed\|verify}` — `bin/kingdom` needs three edits: `cmd_trapline()`, a `case` arm at `:337-355`, a line in the `cmd_help` heredoc at `:312-335` |
 | placements map | `kingdom/trapline/placements.jsonl` — the only place `prefix → location` is written |
-| public face | `site/trapline.html`, carried by `bin/yau --carry` like everything else |
+| public face | `site/trapline.html`, published from KINGDOM-OS with the rest of the door |
 
 **Precondition nobody can skip:** the zerone localnet is **halted at height 29372 since
 2026-07-12**. Only `val0` is alive (launchd `life.zerone.plist`). A trap that broadcasts
